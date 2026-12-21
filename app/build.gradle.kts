@@ -13,7 +13,7 @@ android {
 
     defaultConfig {
         applicationId = "com.liuyuanhai.compose"
-        minSdk = 23
+        minSdk = 24
         targetSdk = 37
         versionCode = 1
         versionName = "1.0"
@@ -41,6 +41,8 @@ dependencies {
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.material3)
+    implementation(libs.coil.compose)//compose加载图片
+    implementation(libs.coil.network.okhttp)//compose加载图片
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)

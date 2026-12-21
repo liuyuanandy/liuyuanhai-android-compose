@@ -1,5 +1,6 @@
 package com.liuyuanhai.compose
 
+import android.content.Intent
 import android.content.res.Configuration
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -29,19 +30,23 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.liuyuanhai.compose.screens.MainActivityScreen
 import com.liuyuanhai.compose.ui.theme.LiuyuanhaiandroidcomposeTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()//让 Activity 内容可以绘制到状态栏和导航栏区域的后面
+//        enableEdgeToEdge()//让 Activity 内容可以绘制到状态栏和导航栏区域的后面
         setContent {//设置布局
             LiuyuanhaiandroidcomposeTheme {//使用主题
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->//scaffold 显示内容区域
-
-                    GreetingText(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)//设置Greeting的内容避开状态栏和导航栏遮挡区域（设置后不会被遮挡）
+                    MainActivityScreen(
+                        onSingleTextClick = {
+                            startActivity(Intent(this, SingleTextActivity::class.java))
+                        },
+                        onSingleImageClick = {
+                            startActivity(Intent(this, SingleImageActivity::class.java))
+                        }
                     )
                 }
             }
@@ -53,7 +58,7 @@ class MainActivity : ComponentActivity() {
 fun GreetingText(name: String, modifier: Modifier = Modifier) {
     Text(
         text = "Hello $name!",
-        modifier = modifier
+        modifier = modifier.padding()
     )
 }
 @Composable //可组合函数
@@ -223,11 +228,13 @@ fun GreetingPreview() {
 //        GreetingRow2("Android")
 //        GreetingMaterialDesign("Android")
 
-        val titles:ArrayList<String>  = ArrayList<String>()
-        for(i in 0..20){
-            titles.add("title $i")
-        }
+//        val titles:ArrayList<String>  = ArrayList<String>()
+//        for(i in 0..20){
+//            titles.add("title $i")
+//        }
 //        GreetingVerticalList(titles)
-        GreetingHorizontalList(titles)
+//        GreetingHorizontalList(titles)
+
     }
+
 }
