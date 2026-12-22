@@ -77,29 +77,7 @@ fun GreetingImage() {
             .border(1.5.dp, MaterialTheme.colorScheme.primary, CircleShape)//使用Material Design Color
     )
 }
-@Composable //可组合函数
-fun GreetingColumn(name: String) {
-    Column {//垂直排列元素
-        Text(
-            text = "Hello $name!",
-        )
-        Text(
-            text = "Hello $name!",
-        )
-    }
 
-}
-@Composable //可组合函数
-fun GreetingRow(name: String) {
-    Row{//水平排列元素
-        Text(
-            text = "Hello $name!",
-        )
-        Text(
-            text = "Hello $name!",
-        )
-    }
-}
 @Composable //可组合函数
 fun GreetingRow2(name: String) {
     Row(modifier = Modifier.padding(all = 8.dp)){//水平排列元素
