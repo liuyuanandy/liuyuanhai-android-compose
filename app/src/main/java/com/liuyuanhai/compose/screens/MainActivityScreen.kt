@@ -31,6 +31,10 @@ fun MainActivityScreen(onSingleTextClick: () -> Unit = {},
             name = "单个Image测试",
             onClick = onSingleImageClick,
         )
+        TextItemScreen(
+            name = "Row测试",
+            onClick = onRowClick,
+        )
     }
 }
 @Composable //可组合函数

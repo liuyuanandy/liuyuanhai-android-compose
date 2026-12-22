@@ -46,6 +46,9 @@ class MainActivity : ComponentActivity() {
                         },
                         onSingleImageClick = {
                             startActivity(Intent(this, SingleImageActivity::class.java))
+                        },
+                        onRowClick = {
+                            startActivity(Intent(this, SingleImageActivity::class.java))
                         }
                     )
                 }

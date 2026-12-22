@@ -3,7 +3,9 @@ package com.liuyuanhai.compose.screens
 import android.content.res.Configuration
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -38,6 +40,6 @@ fun SingleImageScreen(onClick: () -> Unit = {}, modifier: Modifier = Modifier) {
 @Composable //可组合函数
 fun SingleImageScreenPreView() {
     LiuyuanhaiandroidcomposeTheme {
-        SingleImageScreen(modifier = Modifier.size(100.dp))
+        SingleImageScreen(modifier = Modifier.width(200.dp).height(100.dp))
     }
 }

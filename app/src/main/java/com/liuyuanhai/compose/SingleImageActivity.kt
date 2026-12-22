@@ -25,12 +25,11 @@ class SingleImageActivity : ComponentActivity() {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->//scaffold 显示内容区域
                     Column {
                         SingleImageScreen(modifier = Modifier.size(100.dp))
-                        Spacer(modifier = Modifier.width(8.dp))
+                        Spacer(modifier = Modifier.width(18.dp))
                         SingleImageUrlScreen(modifier = Modifier.size(100.dp))
                     }
                 }
             }
-
         }
     }
 }
