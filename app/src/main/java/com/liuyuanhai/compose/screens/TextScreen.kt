@@ -22,6 +22,10 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.liuyuanhai.compose.R
 import com.liuyuanhai.compose.ui.theme.LiuyuanhaiandroidcomposeTheme
+/**
+ * 本文件主要用于查看Compose文本效果
+ */
+
 @Composable //可组合函数
 fun TextScreen(name:String,onClick: () -> Unit = {},modifier: Modifier = Modifier){
     Text(
@@ -60,11 +64,6 @@ fun SingleTextScreen(name:String,onClick: () -> Unit = {},modifier: Modifier = M
     )
 }
 @Preview(name = "Light Mode")//预览界面
-@Preview(//启用深色主题
-    uiMode = Configuration.UI_MODE_NIGHT_YES,
-    showBackground = true,
-    name = "Dark Mode"
-)
 @Composable //可组合函数
 fun GreetingPreView() {
     LiuyuanhaiandroidcomposeTheme {

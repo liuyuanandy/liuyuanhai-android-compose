@@ -39,20 +39,22 @@ fun TestTextScreen(name:String,onClick: () -> Unit = {},modifier: Modifier = Mod
     )
 }
 
-//深/浅色主题
+
 @Preview(name = "Light Mode")//启用白天模式
-@Preview(//启用深色主题
+@Preview(//启用深色/深色主题
     uiMode = Configuration.UI_MODE_NIGHT_YES,
     showBackground = true,
-    name = "Dark Mode"
+//    name = "Dark Mode"
 )
 //使用背景
 @Preview(//启用深色主题
+    name = "使用背景",
     showBackground = true,
     backgroundColor = 0xFF000000
 )
 //是否显示系统 UI（状态栏、导航栏等）
 @Preview(
+    name = "使用系统 UI",
     showSystemUi = true,
     widthDp = 320,
     heightDp = 140
@@ -64,11 +66,13 @@ fun TestTextScreen(name:String,onClick: () -> Unit = {},modifier: Modifier = Mod
 
 //设置预览宽高
 @Preview(
+    name = "设置屏幕尺寸",
     widthDp = 320,
     heightDp = 140
 )
 //设置字体缩放倍数
 @Preview(
+    name = "设置字体缩放",
     fontScale = 0.5f
 )
 //多语言预览locale = "zh-rCN"
